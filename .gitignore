@@ -25,3 +25,6 @@ project.assets.json
 # OS
 Thumbs.db
 .DS_Store
+
+# Local extracted proprietary NuGet packages
+/NugetPackages/GDG.SharePoint.ADOProvider*/
