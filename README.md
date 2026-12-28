@@ -1,5 +1,7 @@
 # Passero Framework
 
+> ⚠️ **Questo repository è archiviato.** Il nuovo repository GitHub di riferimento è [github.com/gdelgiovine/PasseroFramework.DEV](https://github.com/gdelgiovine/PasseroFramework.DEV)
+
 Un **framework MVVM (Model-View-ViewModel)** moderno e completo per **Wisej.NET**, progettato per semplificare lo sviluppo di applicazioni web enterprise con supporto multi-target (.NET Framework 4.8, .NET 8).
 
 A framework built on top of [Wisej.NET](https://wisej.com/) for building enterprise web applications with a .NET-first approach.
@@ -272,7 +274,7 @@ Copyright (c) 2024 Gabriele Del Giovine
 
 ## 🔗 Repository GitHub di Riferimento
 
-- [PasseroFramework.dev](https://github.com/gdelgiovine/PasseroFramework.dev) - Nuovo repository GitHub di riferimento del framework
+- [PasseroFramework.DEV](https://github.com/gdelgiovine/PasseroFramework.DEV) - Nuovo repository GitHub di riferimento del framework
 - [PasseroFramework](https://github.com/gdelgiovine/PasseroFramework) - Repository precedente (archiviato)
 
 ## 🤝 Contribuire
