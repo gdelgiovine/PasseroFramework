@@ -270,6 +270,11 @@ Copyright (c) 2024 Gabriele Del Giovine
 - GitHub: [github.com/gdelgiovine/PasseroFramework](https://github.com/gdelgiovine/PasseroFramework)
 - YouTube: Tutorial disponibili sul canale
 
+## 🔗 Repository GitHub di Riferimento
+
+- [PasseroFramework.dev](https://github.com/gdelgiovine/PasseroFramework.dev) - Nuovo repository GitHub di riferimento del framework
+- [PasseroFramework](https://github.com/gdelgiovine/PasseroFramework) - Repository precedente (archiviato)
+
 ## 🤝 Contribuire
 
 I contributi sono benvenuti! Per favore:
